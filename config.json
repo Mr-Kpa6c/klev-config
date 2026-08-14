@@ -1,0 +1,5 @@
+{
+    "weather_base": "https://api.open-meteo.com/v1/forecast",
+    "weatherapi_key": "73201d2f69d140f3a3a63310261208",
+    "notice": ""
+  }
